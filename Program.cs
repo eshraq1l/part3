@@ -236,3 +236,31 @@ class Program8
         }
     }
 }
+///////////////////////////////////////////////////////////////////////
+/// solve Task 9 - Round Up / Round Down Explorer
+/// 
+
+class Program9
+{
+    static void Main()
+    {
+        Console.WriteLine(" Round Nearest / Up / Down Explorer ");
+
+        Console.Write("Enter a decimal number: ");
+        double decimalNumber = Convert.ToDouble(Console.ReadLine());
+
+        // Rounds to the nearest whole number - covered in class;
+        double nearestRounded = Math.Round(decimalNumber);
+
+        // Always rounds up - Math.Ceiling (researched, not covered in class);
+        double roundedUp = Math.Ceiling(decimalNumber);
+
+        // Always rounds down - Math.Floor (researched, not covered in class);
+        double roundedDown = Math.Floor(decimalNumber);
+
+        Console.WriteLine($"Original number: {decimalNumber}");
+        Console.WriteLine($"Rounded to nearest whole number (Math.Round): {nearestRounded}");
+        Console.WriteLine($"Always rounded up (Math.Ceiling): {roundedUp}");
+        Console.WriteLine($"Always rounded down (Math.Floor): {roundedDown}");
+    }
+}
