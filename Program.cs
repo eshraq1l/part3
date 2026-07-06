@@ -137,3 +137,37 @@ class Program5
         }
     }
 }
+///////////////////////////////////////////////////////
+/// solve Task 6 - Password Strength Checker
+/// 
+
+class Program6
+{
+    static void Main()
+    {
+        Console.WriteLine(" Password Strength Checker ");
+
+        Console.Write("Enter your password: ");
+        string enteredPassword = Console.ReadLine()!;
+
+        bool isLongEnough = enteredPassword.Length >= 8;
+        bool containsForbiddenWord = enteredPassword.ToLower().Contains("password");
+
+        if (isLongEnough && !containsForbiddenWord)
+        {
+            Console.WriteLine("Result: Strong");
+        }
+        else if (!isLongEnough && containsForbiddenWord)
+        {
+            Console.WriteLine("Result: Weak - Reason: too short and contains the word 'password'");
+        }
+        else if (!isLongEnough)
+        {
+            Console.WriteLine("Result: Weak - Reason: less than 8 characters");
+        }
+        else
+        {
+            Console.WriteLine("Result: Weak - Reason: contains the word 'password'");
+        }
+    }
+}
