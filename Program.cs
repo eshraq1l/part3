@@ -92,7 +92,7 @@ internal class Program3
 }
 //////////////////////////////////////////////////////////////////////////////////
 ///solve Task 4 - Subscription End Date
-///using System;
+///
 
 class Program4
 {
@@ -108,5 +108,32 @@ class Program4
 
         Console.WriteLine($"Today's date: {startDate.ToString("yyyy-MM-dd")}");
         Console.WriteLine($"Your free trial ends on: {endDate.ToString("yyyy-MM-dd")}");
+    }
+}
+////////////////////////////////////////////////////////////////////////
+///solve Task 5 - Grade Rounding System
+///
+
+class Program5
+{
+    static void Main()
+    {
+        Console.WriteLine(" Grade Rounding System ");
+
+        Console.Write("Enter your raw exam score (e.g. 89.5 ");
+        double rawScore = Convert.ToDouble(Console.ReadLine());
+
+        double roundedScore = Math.Round(rawScore, 0);
+
+        Console.WriteLine($"Rounded score: {roundedScore}");
+
+        if (roundedScore >= 60)
+        {
+            Console.WriteLine("Result: Pass");
+        }
+        else
+        {
+            Console.WriteLine("Result: Fail");
+        }
     }
 }
