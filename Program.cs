@@ -171,3 +171,32 @@ class Program6
         }
     }
 }
+/////////////////////////////////////////////////////////////
+///solve Task 7 - Clean Name Comparator
+///using System;
+
+class Program7
+{
+    static void Main()
+    {
+        Console.WriteLine("=== Clean Name Comparator ===");
+
+        Console.Write("Enter the name (first time): ");
+        string firstEntry = Console.ReadLine()!;
+
+        Console.Write("Enter the same name again: ");
+        string secondEntry = Console.ReadLine()!;
+
+        string cleanedFirst = firstEntry.Trim().ToUpper();
+        string cleanedSecond = secondEntry.Trim().ToUpper();
+
+        if (cleanedFirst == cleanedSecond)
+        {
+            Console.WriteLine("Result: Match");
+        }
+        else
+        {
+            Console.WriteLine("Result: No Match");
+        }
+    }
+}
