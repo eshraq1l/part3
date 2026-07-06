@@ -29,6 +29,10 @@
 
 class Program
 {
+    public Program()
+    {
+    }
+
     static void Main()
     {
         Console.WriteLine(" Power & Root Explorer ");
@@ -41,5 +45,48 @@ class Program
 
         Console.WriteLine($"The square of {inputNumber} is: {squaredValue}");
         Console.WriteLine($"The square root of {inputNumber} is: {squareRootValue}");
+    }
+}
+////////////////////////////////////////////////////////////////////////////
+///solve Task 3 - Name Formatter
+///
+internal class Program3
+{
+    public Program3()
+    {
+    }
+
+    static void Main()
+    {
+
+
+
+        Console.WriteLine("Name Formatter ");
+
+        Console.Write("Enter your full name: ");
+        string fullName = Console.ReadLine()!;
+
+        string upperName = fullName.ToUpper();
+        string lowerName = fullName.ToLower();
+        int nameLength = fullName.Length;
+
+        Console.WriteLine("Uppercase: {upperName}");
+        Console.WriteLine("Lowercase: {lowerName}");
+        Console.WriteLine("Character count: {nameLength}");
+    }
+
+    public override bool Equals(object? obj)
+    {
+        return base.Equals(obj);
+    }
+
+    public override int GetHashCode()
+    {
+        return base.GetHashCode();
+    }
+
+    public override string? ToString()
+    {
+        return base.ToString();
     }
 }
