@@ -90,3 +90,23 @@ internal class Program3
         return base.ToString();
     }
 }
+//////////////////////////////////////////////////////////////////////////////////
+///solve Task 4 - Subscription End Date
+///using System;
+
+class Program4
+{
+    static void Main()
+    {
+        Console.WriteLine("=== Free Trial End Date Calculator ===");
+
+        Console.Write("Enter the number of free trial days: ");
+        int trialDays = Convert.ToInt32(Console.ReadLine());
+
+        DateTime startDate = DateTime.Today;
+        DateTime endDate = startDate.AddDays(trialDays);
+
+        Console.WriteLine($"Today's date: {startDate.ToString("yyyy-MM-dd")}");
+        Console.WriteLine($"Your free trial ends on: {endDate.ToString("yyyy-MM-dd")}");
+    }
+}
