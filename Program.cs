@@ -200,3 +200,39 @@ class Program7
         }
     }
 }
+/////////////////////////////////////////////////////////////////////////////////////////
+/// solve Task 8 - Membership Expiry Checker
+/// 
+
+class Program8
+{
+    static void Main()
+    {
+        Console.WriteLine("-- Membership Expiry Checker -- ");
+
+        Console.Write("Enter the membership start date (e.g. 2026-01-10): ");
+        string startDateText = Console.ReadLine()!;
+
+        Console.Write("Enter the number of valid membership days: ");
+        int validDays = Convert.ToInt32(Console.ReadLine()!);
+
+        try
+        {
+            DateTime membershipStart = DateTime.Parse(startDateText);
+            DateTime membershipExpiry = membershipStart.AddDays(validDays);
+
+            if (membershipExpiry >= DateTime.Today)
+            {
+                Console.WriteLine($"Status: Active - expires on {membershipExpiry.ToString("yyyy-MM-dd")}");
+            }
+            else
+            {
+                Console.WriteLine($"Status: Expired - expired on {membershipExpiry.ToString("yyyy-MM-dd")}");
+            }
+        }
+        catch (FormatException)
+        {
+            Console.WriteLine("Sorry, the date format you entered is invalid.");
+        }
+    }
+}
