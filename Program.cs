@@ -348,3 +348,44 @@ class Program11
         }
     }
 }
+/////////////////////////////////////////////////////////////////////////////////////
+///solve Task 12 - Birthday Insights
+///using System;
+
+class Program12
+{
+    static void Main()
+    {
+        Console.WriteLine(" Birthday Insights ");
+
+        Console.Write("Enter your date of birth (e.g. 2000-05-14): ");
+        string birthDateText = Console.ReadLine()!;
+
+        try
+        {
+            DateTime birthDate = DateTime.Parse(birthDateText);
+            DateTime today = DateTime.Today;
+
+            int calculatedAge = today.Year - birthDate.Year;
+
+            // If this year's birthday hasn't happened yet, subtract one year;
+            bool birthdayNotHappenedYet = (today.Month < birthDate.Month) ||
+                                           (today.Month == birthDate.Month && today.Day < birthDate.Day);
+
+            if (birthdayNotHappenedYet)
+            {
+                calculatedAge = calculatedAge - 1;
+            }
+
+            // DayOfWeek was not covered in class - researched to get the weekday;
+            DayOfWeek birthWeekday = birthDate.DayOfWeek;
+
+            Console.WriteLine($"Your current age: {calculatedAge} years");
+            Console.WriteLine($"You were born on a: {birthWeekday}");
+        }
+        catch (FormatException)
+        {
+            Console.WriteLine("Sorry, that date format is invalid. Try something like 2000-05-14.");
+        }
+    }
+}
