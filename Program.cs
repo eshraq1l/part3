@@ -296,3 +296,55 @@ class Program10
         }
     }
 }
+
+/////////////////////////////////////////////////////
+///solve Task 11 - One-Time Password (OTP) Generator
+///
+class Program11
+{
+    static void Main()
+    {
+        Console.WriteLine(" (OTP) Verification Simulator ");
+
+        // Random was not covered in class - researched to generate a number within a range
+        Random randomGenerator = new Random();
+        int generatedCode = randomGenerator.Next(1000, 10000); // 10000 is exclusive, so range is really 1000-9999
+
+        Console.WriteLine($"Your verification code has been sent: {generatedCode}");
+
+        int remainingAttempts = 3;
+        bool isVerified = false;
+
+        while (remainingAttempts > 0 && !isVerified)
+        {
+            Console.Write($"Enter the code you received (attempts left: {remainingAttempts}): ");
+            string userInput = Console.ReadLine()!;
+
+            try
+            {
+                int enteredCode = Convert.ToInt32(userInput);
+
+                if (enteredCode == generatedCode)
+                {
+                    isVerified = true;
+                    Console.WriteLine("Verified - the code matched successfully!");
+                }
+                else
+                {
+                    remainingAttempts--;
+                    Console.WriteLine("Incorrect code, please try again.");
+                }
+            }
+            catch (FormatException)
+            {
+                remainingAttempts--;
+                Console.WriteLine("Please enter digits only.");
+            }
+        }
+
+        if (!isVerified)
+        {
+            Console.WriteLine("Verification Failed - no attempts remaining.");
+        }
+    }
+}
