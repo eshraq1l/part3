@@ -264,3 +264,35 @@ class Program9
         Console.WriteLine($"Always rounded down (Math.Floor): {roundedDown}");
     }
 }
+/////////////////////////////////////////////////////
+///solve Task 10 - Word Position Finder
+///using System;
+
+class Program10
+{
+    static void Main()
+    {
+        Console.WriteLine(" Word Position Finder ");
+
+        Console.Write("Enter a full sentence: ");
+        string sentence = Console.ReadLine()!;
+
+        Console.Write("Enter the word you want to search for: ");
+        string searchWord = Console.ReadLine()!;
+
+        if (!sentence.Contains(searchWord))
+        {
+            Console.WriteLine("The word was not found in the sentence.");
+        }
+        else
+        {
+            // IndexOf and LastIndexOf were not covered in class - researched
+            // because they return the actual position, not just true/false
+            int firstPosition = sentence.IndexOf(searchWord);
+            int lastPosition = sentence.LastIndexOf(searchWord);
+
+            Console.WriteLine($"First occurrence at position: {firstPosition}");
+            Console.WriteLine($"Last occurrence at position: {lastPosition}");
+        }
+    }
+}
