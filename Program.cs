@@ -23,4 +23,23 @@
 
     }
 }
+//////////////////////////////////////////////////////////////////////////////////////////////
+// solve Task 2 - Power & Root Explorer
 
+
+class Program
+{
+    static void Main()
+    {
+        Console.WriteLine(" Power & Root Explorer ");
+
+        Console.Write("Enter a num: ");
+        double inputNumber = Convert.ToDouble(Console.ReadLine());
+
+        double squaredValue = Math.Pow(inputNumber, 2);
+        double squareRootValue = Math.Sqrt(inputNumber);
+
+        Console.WriteLine($"The square of {inputNumber} is: {squaredValue}");
+        Console.WriteLine($"The square root of {inputNumber} is: {squareRootValue}");
+    }
+}
