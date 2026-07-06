@@ -33,7 +33,7 @@ class Program
     {
     }
 
-    static void Main()
+    static void Main1()
     {
         Console.WriteLine(" Power & Root Explorer ");
 
@@ -56,7 +56,7 @@ internal class Program3
     {
     }
 
-    static void Main()
+    static void Main2()
     {
 
 
@@ -96,7 +96,7 @@ internal class Program3
 
 class Program4
 {
-    static void Main()
+    static void Main4()
     {
         Console.WriteLine("=== Free Trial End Date Calculator ===");
 
@@ -116,7 +116,7 @@ class Program4
 
 class Program5
 {
-    static void Main()
+    static void Main5()
     {
         Console.WriteLine(" Grade Rounding System ");
 
@@ -143,7 +143,7 @@ class Program5
 
 class Program6
 {
-    static void Main()
+    static void Main6()
     {
         Console.WriteLine(" Password Strength Checker ");
 
@@ -177,7 +177,7 @@ class Program6
 
 class Program7
 {
-    static void Main()
+    static void Main7()
     {
         Console.WriteLine("=== Clean Name Comparator ===");
 
@@ -206,7 +206,7 @@ class Program7
 
 class Program8
 {
-    static void Main()
+    static void Main8()
     {
         Console.WriteLine("-- Membership Expiry Checker -- ");
 
@@ -242,7 +242,7 @@ class Program8
 
 class Program9
 {
-    static void Main()
+    static void Main9()
     {
         Console.WriteLine(" Round Nearest / Up / Down Explorer ");
 
@@ -270,7 +270,7 @@ class Program9
 
 class Program10
 {
-    static void Main()
+    static void Main10()
     {
         Console.WriteLine(" Word Position Finder ");
 
@@ -302,7 +302,7 @@ class Program10
 ///
 class Program11
 {
-    static void Main()
+    static void Main11()
     {
         Console.WriteLine(" (OTP) Verification Simulator ");
 
@@ -354,7 +354,7 @@ class Program11
 
 class Program12
 {
-    static void Main()
+    static void Main12()
     {
         Console.WriteLine(" Birthday Insights ");
 
