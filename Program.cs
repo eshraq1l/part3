@@ -582,4 +582,37 @@ class Program26
         Console.WriteLine("2nd place: {gameScores[1]}");
         Console.WriteLine("3rd place: {gameScores[2]}");
     }
+}////////////////////////////////////////////////////
+//solve task 8
+class Program27
+{
+    static void Main27()
+    {
+        Console.WriteLine("-- Undo Last Action --");
+
+        Stack<string> actionHistory = new Stack<string>();
+
+        Console.WriteLine("Type the actions you performed, one at a time. Type 'stop' when you're done.");
+        string currentAction = Console.ReadLine()!;
+
+        while (currentAction.ToLower() != "stop")
+        {
+            actionHistory.Push(currentAction);
+            currentAction = Console.ReadLine()!;
+        }
+
+        Console.WriteLine("\nUndoing the last two actions...");
+
+        string firstUndo = actionHistory.Pop();
+        Console.WriteLine($"Undone: {firstUndo}");
+
+        string secondUndo = actionHistory.Pop();
+        Console.WriteLine($"Undone: {secondUndo}");
+
+        Console.WriteLine("\nActions still remaining on the stack:");
+        foreach (string remainingAction in actionHistory)
+        {
+            Console.WriteLine($"- {remainingAction}");
+        }
+    }
 }
