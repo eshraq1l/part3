@@ -432,4 +432,26 @@ class Program14
 
         Console.WriteLine("{userNumber} squared is {squaredResult}");
     }
+}//////////////////////////////////////////////////////////
+//solve Task 3 - Celsius to Fahrenheit Function
+
+class Program15
+{
+    static double CelsiusToFahrenheit(double celsiusValue)
+    {
+        double fahrenheitValue = (celsiusValue * 9 / 5) + 32;
+        return fahrenheitValue;
+    }
+
+    static void Main15()
+    {
+        Console.WriteLine("=== Celsius to Fahrenheit Converter ===");
+
+        Console.Write("Enter a temperature in Celsius: ");
+        double celsiusInput = Convert.ToDouble(Console.ReadLine());
+
+        double convertedTemp = CelsiusToFahrenheit(celsiusInput);
+
+        Console.WriteLine($"{celsiusInput}°C is equal to {convertedTemp}°F");
+    }
 }
