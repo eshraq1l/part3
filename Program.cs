@@ -455,3 +455,24 @@ class Program15
         Console.WriteLine($"{celsiusInput}°C is equal to {convertedTemp}°F");
     }
 }
+///////////////////////////////////////////////////////////////////////
+///solve Task 4 - Fixed Menu Display Function
+///using System;
+
+class Program16
+{
+    static void DisplayMenu()
+    {
+        Console.WriteLine("-----((((( Main Menu )))))-----");
+        Console.WriteLine("1) Start");
+        Console.WriteLine("2) Help");
+        Console.WriteLine("3) Exit");
+        Console.WriteLine("----------------------");
+    }
+
+    static void Main16()
+    {
+        Console.WriteLine("(( Fixed Menu Display ))");
+        DisplayMenu();
+    }
+}
