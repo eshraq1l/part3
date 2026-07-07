@@ -462,4 +462,26 @@ class Program22
         string previousPage = browsingHistory.Pop();
         Console.WriteLine($"You landed back on: {previousPage}");
     }
+}/////////////////////////////////////
+//solve task4
+
+class Program23
+{
+    static void Main23()
+    {
+        Console.WriteLine("-- Customer Service Queue --");
+
+        Queue<string> customerLine = new Queue<string>();
+
+        for (int customerCounter = 1; customerCounter <= 3; customerCounter++)
+        {
+            Console.Write("Enter customer #{customerCounter}'s name: ");
+            string customerName = Console.ReadLine()!;
+            customerLine.Enqueue(customerName);
+        }
+
+        Console.WriteLine("\nCalling the next customer...");
+        string servedCustomer = customerLine.Dequeue();
+        Console.WriteLine("Now serving: {servedCustomer}");
+    }
 }
