@@ -538,3 +538,46 @@ class Program18
         Console.WriteLine("Perimeter: {perimeterResult}");
     }
 }
+//////////////////////////////////////////////////////////////////////////
+///////////solve Task 7 - Grade Letter Function
+///
+
+
+class Program19
+{
+    static string GetGradeLetter(int score)
+    {
+        if (score >= 90)
+        {
+            return "A";
+        }
+        else if (score >= 80)
+        {
+            return "B";
+        }
+        else if (score >= 70)
+        {
+            return "C";
+        }
+        else if (score >= 60)
+        {
+            return "D";
+        }
+        else
+        {
+            return "F";
+        }
+    }
+
+    static void Main19()
+    {
+        Console.WriteLine(" Grade Letter Lookup ");
+
+        Console.Write("Enter the exam score: ");
+        int examScore = Convert.ToInt32(Console.ReadLine());
+
+        string letterGrade = GetGradeLetter(examScore);
+
+        Console.WriteLine("A score of {examScore} corresponds to grade: {letterGrade}");
+    }
+}
