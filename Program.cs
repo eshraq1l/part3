@@ -556,3 +556,30 @@ class Program25
         }
     }
 }
+//////////////////////////////////////////////////////////////////////////////
+/////solve task 7
+
+class Program26
+{
+    static void Main26()
+    {
+        Console.WriteLine("-- High Score Podium --");
+
+        List<int> gameScores = new List<int>();
+
+        for (int scoreCounter = 1; scoreCounter <= 5; scoreCounter++)
+        {
+            Console.Write("Enter score #{scoreCounter}: ");
+            int scoreEntry = Convert.ToInt32(Console.ReadLine());
+            gameScores.Add(scoreEntry);
+        }
+
+        gameScores.Sort();
+        gameScores.Reverse();
+
+        Console.WriteLine("\n----- Podium -----");
+        Console.WriteLine("1st place: {gameScores[0]}");
+        Console.WriteLine("2nd place: {gameScores[1]}");
+        Console.WriteLine("3rd place: {gameScores[2]}");
+    }
+}
