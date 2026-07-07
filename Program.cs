@@ -518,4 +518,41 @@ class Program24
         Console.WriteLine("Highest grade: {highestGrade}");
         Console.WriteLine("Average grade: {averageGrade}");
     }
+}//////////////////////////////////////////////////////
+///solve task 6
+
+
+class Program25
+{
+    static void Main25()
+    {
+        Console.WriteLine("-- Filtered Shopping List --");
+
+        List<string> shoppingList = new List<string>();
+
+        Console.WriteLine("Enter shopping items one by one, type 'done' when you're finished.");
+        string currentEntry = Console.ReadLine()!;
+
+        while (currentEntry.ToLower() != "done")
+        {
+            shoppingList.Add(currentEntry);
+            currentEntry = Console.ReadLine()!;
+        }
+
+        Console.WriteLine("\nYour shopping list before removal:");
+        foreach (string listedItem in shoppingList)
+        {
+            Console.WriteLine($"- {listedItem}");
+        }
+
+        Console.Write("\nWhich item would you like to remove? ");
+        string itemToRemove = Console.ReadLine()!;
+        shoppingList.Remove(itemToRemove);
+
+        Console.WriteLine("\nYour shopping list after removal:");
+        foreach (string listedItem in shoppingList)
+        {
+            Console.WriteLine($"- {listedItem}");
+        }
+    }
 }
