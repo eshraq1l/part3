@@ -616,3 +616,54 @@ class Program27
         }
     }
 }
+/////////////////////////////////////////////////////////
+///solve task 9
+
+class Program28
+{
+    static double CalculateAverage(List<int> gradesList)
+    {
+        int runningTotal = 0;
+        foreach (int gradeValue in gradesList)
+        {
+            runningTotal += gradeValue;
+        }
+        return runningTotal / (double)gradesList.Count;
+    }
+
+    static int FindFirstFailing(List<int> gradesList)
+    {
+        return gradesList.Find(gradeValue => gradeValue < 60);
+    }
+
+    static void Main28()
+    {
+        Console.WriteLine("-- Grade Analyzer --");
+
+        Console.Write("How many grades would you like to enter? ");
+        int gradeCount = Convert.ToInt32(Console.ReadLine());
+
+        List<int> enteredGrades = new List<int>();
+
+        for (int gradeIndex = 1; gradeIndex <= gradeCount; gradeIndex++)
+        {
+            Console.Write("Enter grade #{gradeIndex}: ");
+            int gradeValue = Convert.ToInt32(Console.ReadLine());
+            enteredGrades.Add(gradeValue);
+        }
+
+        double classAverage = CalculateAverage(enteredGrades);
+        int firstFailingGrade = FindFirstFailing(enteredGrades);
+
+        Console.WriteLine("\nClass average: {classAverage}");
+
+        if (firstFailingGrade == 0)
+        {
+            Console.WriteLine("No failing grades found (nothing below 60).");
+        }
+        else
+        {
+            Console.WriteLine("First failing grade found: {firstFailingGrade}");
+        }
+    }
+}
