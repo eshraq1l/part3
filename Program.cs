@@ -391,4 +391,22 @@ class Program12
 }
 //////////////////////////////////////////////////////////////////////////////////////////
 ///part 4 solution 
-///
+///Task 1 - Personalized Welcome Function
+
+class Program13
+{
+    static void PrintWelcome(string userName)
+    {
+        Console.WriteLine($"Welcome aboard, {userName}! We're really glad you're here.");
+    }
+
+    static void Main()
+    {
+        Console.WriteLine("=== Personalized Welcome ===");
+
+        Console.Write("What's your name? ");
+        string enteredName = Console.ReadLine()!;
+
+        PrintWelcome(enteredName);
+    }
+}
