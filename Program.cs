@@ -505,3 +505,36 @@ class Program17
         }
     }
 }
+////////////////////////////////////////////////////////
+///solve Task 6 - Rectangle Area & Perimeter Functions
+///using System;
+
+class Program18
+{
+    static double CalculateArea(double length, double width)
+    {
+        return length * width;
+    }
+
+    static double CalculatePerimeter(double length, double width)
+    {
+        return 2 * (length + width);
+    }
+
+    static void Main18()
+    {
+        Console.WriteLine(" Rectangle Area & Perimeter ");
+
+        Console.Write("Enter the rectangle's length: ");
+        double rectLength = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Enter the rectangle's width: ");
+        double rectWidth = Convert.ToDouble(Console.ReadLine());
+
+        double areaResult = CalculateArea(rectLength, rectWidth);
+        double perimeterResult = CalculatePerimeter(rectLength, rectWidth);
+
+        Console.WriteLine("Area: {areaResult}");
+        Console.WriteLine("Perimeter: {perimeterResult}");
+    }
+}
