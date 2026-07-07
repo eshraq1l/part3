@@ -666,4 +666,57 @@ class Program28
             Console.WriteLine("First failing grade found: {firstFailingGrade}");
         }
     }
+}////////////////////////////////////////////////////
+///solve task 10
+
+class Program29
+{
+    static Queue<string> RemoveJob(Queue<string> originalQueue, string jobNameToCancel)
+    {
+        Queue<string> updatedQueue = new Queue<string>();
+
+        while (originalQueue.Count > 0)
+        {
+            string currentJob = originalQueue.Dequeue();
+            if (currentJob != jobNameToCancel)
+            {
+                updatedQueue.Enqueue(currentJob);
+            }
+        }
+
+        return updatedQueue;
+    }
+
+    static void Main29()
+    {
+        Console.WriteLine("-- Print Queue Manager --");
+
+        Queue<string> printJobs = new Queue<string>();
+
+        Console.WriteLine("Enter print job names one by one, type 'done' when you're finished.");
+        string jobEntry = Console.ReadLine()!;
+
+        while (jobEntry.ToLower() != "done")
+        {
+            printJobs.Enqueue(jobEntry);
+            jobEntry = Console.ReadLine()!;
+        }
+
+        Console.WriteLine("\nPrint queue before cancellation:");
+        foreach (string queuedJob in printJobs)
+        {
+            Console.WriteLine("- {queuedJob}");
+        }
+
+        Console.Write("\nWhich job would you like to cancel? ");
+        string jobToCancel = Console.ReadLine()!;
+
+        printJobs = RemoveJob(printJobs, jobToCancel);
+
+        Console.WriteLine("\nPrint queue after cancellation:");
+        foreach (string queuedJob in printJobs)
+        {
+            Console.WriteLine("- {queuedJob}");
+        }
+    }
 }
