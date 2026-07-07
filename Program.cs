@@ -440,4 +440,26 @@ class Program21
             displayNumber++;
         }
     }
+}//////////////////////////////////////////////
+///solve task3 
+
+class Program22
+{
+    static void Main22()
+    {
+        Console.WriteLine("=== Browsing History Stack ===");
+
+        Stack<string> browsingHistory = new Stack<string>();
+
+        for (int visitCounter = 1; visitCounter <= 3; visitCounter++)
+        {
+            Console.Write($"Enter website URL #{visitCounter}: ");
+            string visitedUrl = Console.ReadLine()!;
+            browsingHistory.Push(visitedUrl);
+        }
+
+        Console.WriteLine("\nPressing the back button...");
+        string previousPage = browsingHistory.Pop();
+        Console.WriteLine($"You landed back on: {previousPage}");
+    }
 }
