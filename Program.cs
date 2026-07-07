@@ -484,4 +484,38 @@ class Program23
         string servedCustomer = customerLine.Dequeue();
         Console.WriteLine("Now serving: {servedCustomer}");
     }
+}//////////////////////////////////////////////////////////////////
+//solve task5 
+
+
+class Program24
+{
+    static void Main24()
+    {
+        Console.WriteLine("-- Array Grade Range --");
+
+        int[] examGrades = new int[5];
+
+        for (int gradeIndex = 0; gradeIndex < examGrades.Length; gradeIndex++)
+        {
+            Console.Write("Enter grade {gradeIndex + 1}: ");
+            examGrades[gradeIndex] = Convert.ToInt32(Console.ReadLine());
+        }
+
+        Array.Sort(examGrades);
+
+        int lowestGrade = examGrades[0];
+        int highestGrade = examGrades[examGrades.Length - 1];
+
+        int gradeTotal = 0;
+        for (int gradeIndex = 0; gradeIndex < examGrades.Length; gradeIndex++)
+        {
+            gradeTotal += examGrades[gradeIndex];
+        }
+        double averageGrade = gradeTotal / 5.0;
+
+        Console.WriteLine("\nLowest grade: {lowestGrade}");
+        Console.WriteLine("Highest grade: {highestGrade}");
+        Console.WriteLine("Average grade: {averageGrade}");
+    }
 }
