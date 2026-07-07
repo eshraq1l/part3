@@ -457,7 +457,7 @@ class Program15
 }
 ///////////////////////////////////////////////////////////////////////
 ///solve Task 4 - Fixed Menu Display Function
-///using System;
+
 
 class Program16
 {
@@ -474,5 +474,34 @@ class Program16
     {
         Console.WriteLine("(( Fixed Menu Display ))");
         DisplayMenu();
+    }
+}/////////////////////////////////////
+//////////solve Task 5 - Even or Odd Function
+
+
+class Program17
+{
+    static bool IsEven(int number)
+    {
+        return number % 2 == 0;
+    }
+
+    static void Main17()
+    {
+        Console.WriteLine(" Even or Odd Checker ");
+
+        Console.Write("Enter number: ");
+        int userNumber = Convert.ToInt32(Console.ReadLine());
+
+        bool numberIsEven = IsEven(userNumber);
+
+        if (numberIsEven)
+        {
+            Console.WriteLine("{userNumber} is Even");
+        }
+        else
+        {
+            Console.WriteLine("{userNumber} is Odd");
+        }
     }
 }
