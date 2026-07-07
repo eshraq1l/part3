@@ -410,3 +410,26 @@ class Program13
         PrintWelcome(enteredName);
     }
 }
+///////////////////////////////////////////////////////////
+///solve Task 2 - Square Number Function
+
+
+class Program14
+{
+    static int Square(int number)
+    {
+        return number * number;
+    }
+
+    static void Main()
+    {
+        Console.WriteLine(" Square Number ");
+
+        Console.Write("Enter number: ");
+        int userNumber = Convert.ToInt32(Console.ReadLine());
+
+        int squaredResult = Square(userNumber);
+
+        Console.WriteLine("{userNumber} squared is {squaredResult}");
+    }
+}
