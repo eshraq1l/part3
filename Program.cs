@@ -580,4 +580,28 @@ class Program19
 
         Console.WriteLine("A score of {examScore} corresponds to grade: {letterGrade}");
     }
+}////////////////////////////////////////////////////////////////////////
+ //solve Task 8 - Countdown Function
+ 
+
+class Program20
+{
+    static void Countdown(int startingNumber)
+    {
+        for (int currentNumber = startingNumber; currentNumber >= 1; currentNumber--)
+        {
+            Console.WriteLine(currentNumber);
+        }
+        Console.WriteLine("Liftoff!");
+    }
+
+    static void Main20()
+    {
+        Console.WriteLine(" Countdown ");
+
+        Console.Write("Enter a starting number: ");
+        int startValue = Convert.ToInt32(Console.ReadLine()!);
+
+        Countdown(startValue);
+    }
 }
