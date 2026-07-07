@@ -389,3 +389,219 @@ class Program12
         }
     }
 }
+//////////////////////////////////////////////////////////////////////////////////////////
+///part 4 solution 
+///Task 1 - Personalized Welcome Function
+
+class Program13
+{
+    static void PrintWelcome(string userName)
+    {
+        Console.WriteLine($"Welcome aboard, {userName}! We're really glad you're here.");
+    }
+
+    static void Main()
+    {
+        Console.WriteLine("=== Personalized Welcome ===");
+
+        Console.Write("What's your name? ");
+        string enteredName = Console.ReadLine()!;
+
+        PrintWelcome(enteredName);
+    }
+}
+///////////////////////////////////////////////////////////
+///solve Task 2 - Square Number Function
+
+
+class Program14
+{
+    static int Square(int number)
+    {
+        return number * number;
+    }
+
+    static void Main()
+    {
+        Console.WriteLine(" Square Number ");
+
+        Console.Write("Enter number: ");
+        int userNumber = Convert.ToInt32(Console.ReadLine());
+
+        int squaredResult = Square(userNumber);
+
+        Console.WriteLine("{userNumber} squared is {squaredResult}");
+    }
+}//////////////////////////////////////////////////////////
+//solve Task 3 - Celsius to Fahrenheit Function
+
+class Program15
+{
+    static double CelsiusToFahrenheit(double celsiusValue)
+    {
+        double fahrenheitValue = (celsiusValue * 9 / 5) + 32;
+        return fahrenheitValue;
+    }
+
+    static void Main15()
+    {
+        Console.WriteLine("=== Celsius to Fahrenheit Converter ===");
+
+        Console.Write("Enter a temperature in Celsius: ");
+        double celsiusInput = Convert.ToDouble(Console.ReadLine());
+
+        double convertedTemp = CelsiusToFahrenheit(celsiusInput);
+
+        Console.WriteLine($"{celsiusInput}°C is equal to {convertedTemp}°F");
+    }
+}
+///////////////////////////////////////////////////////////////////////
+///solve Task 4 - Fixed Menu Display Function
+
+
+class Program16
+{
+    static void DisplayMenu()
+    {
+        Console.WriteLine("-----((((( Main Menu )))))-----");
+        Console.WriteLine("1) Start");
+        Console.WriteLine("2) Help");
+        Console.WriteLine("3) Exit");
+        Console.WriteLine("----------------------");
+    }
+
+    static void Main16()
+    {
+        Console.WriteLine("(( Fixed Menu Display ))");
+        DisplayMenu();
+    }
+}/////////////////////////////////////
+//////////solve Task 5 - Even or Odd Function
+
+
+class Program17
+{
+    static bool IsEven(int number)
+    {
+        return number % 2 == 0;
+    }
+
+    static void Main17()
+    {
+        Console.WriteLine(" Even or Odd Checker ");
+
+        Console.Write("Enter number: ");
+        int userNumber = Convert.ToInt32(Console.ReadLine());
+
+        bool numberIsEven = IsEven(userNumber);
+
+        if (numberIsEven)
+        {
+            Console.WriteLine("{userNumber} is Even");
+        }
+        else
+        {
+            Console.WriteLine("{userNumber} is Odd");
+        }
+    }
+}
+////////////////////////////////////////////////////////
+///solve Task 6 - Rectangle Area & Perimeter Functions
+///using System;
+
+class Program18
+{
+    static double CalculateArea(double length, double width)
+    {
+        return length * width;
+    }
+
+    static double CalculatePerimeter(double length, double width)
+    {
+        return 2 * (length + width);
+    }
+
+    static void Main18()
+    {
+        Console.WriteLine(" Rectangle Area & Perimeter ");
+
+        Console.Write("Enter the rectangle's length: ");
+        double rectLength = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Enter the rectangle's width: ");
+        double rectWidth = Convert.ToDouble(Console.ReadLine());
+
+        double areaResult = CalculateArea(rectLength, rectWidth);
+        double perimeterResult = CalculatePerimeter(rectLength, rectWidth);
+
+        Console.WriteLine("Area: {areaResult}");
+        Console.WriteLine("Perimeter: {perimeterResult}");
+    }
+}
+//////////////////////////////////////////////////////////////////////////
+///////////solve Task 7 - Grade Letter Function
+///
+
+
+class Program19
+{
+    static string GetGradeLetter(int score)
+    {
+        if (score >= 90)
+        {
+            return "A";
+        }
+        else if (score >= 80)
+        {
+            return "B";
+        }
+        else if (score >= 70)
+        {
+            return "C";
+        }
+        else if (score >= 60)
+        {
+            return "D";
+        }
+        else
+        {
+            return "F";
+        }
+    }
+
+    static void Main19()
+    {
+        Console.WriteLine(" Grade Letter Lookup ");
+
+        Console.Write("Enter the exam score: ");
+        int examScore = Convert.ToInt32(Console.ReadLine());
+
+        string letterGrade = GetGradeLetter(examScore);
+
+        Console.WriteLine("A score of {examScore} corresponds to grade: {letterGrade}");
+    }
+}////////////////////////////////////////////////////////////////////////
+ //solve Task 8 - Countdown Function
+ 
+
+class Program20
+{
+    static void Countdown(int startingNumber)
+    {
+        for (int currentNumber = startingNumber; currentNumber >= 1; currentNumber--)
+        {
+            Console.WriteLine(currentNumber);
+        }
+        Console.WriteLine("Liftoff!");
+    }
+
+    static void Main20()
+    {
+        Console.WriteLine(" Countdown ");
+
+        Console.Write("Enter a starting number: ");
+        int startValue = Convert.ToInt32(Console.ReadLine()!);
+
+        Countdown(startValue);
+    }
+}
